@@ -1,0 +1,28 @@
+{
+  "name": "day5-http-express",
+  "version": "1.0.0",
+  "main": "dist/index.js",
+  "scripts": {
+    "http-basics": "ts-node src/01-http-basics.ts",
+    "native-http": "ts-node src/02-native-http.ts",
+    "express-setup": "ts-node src/03-express-setup.ts",
+    "middleware": "ts-node src/04-middleware.ts",
+    "json-api": "ts-node src/05-json-api.ts",
+    "practice": "ts-node src/practice.ts",
+    "dev": "ts-node src/practice.ts",
+    "build": "tsc"
+  },
+  "keywords": ["typescript", "nodejs", "http", "express", "api"],
+  "author": "",
+  "license": "ISC",
+  "description": "Day 5: HTTPの基礎とExpressセットアップ",
+  "devDependencies": {
+    "@types/express": "^4.17.21",
+    "@types/node": "^22.0.0",
+    "ts-node": "^10.9.2",
+    "typescript": "^5.0.0"
+  },
+  "dependencies": {
+    "express": "^4.21.0"
+  }
+}

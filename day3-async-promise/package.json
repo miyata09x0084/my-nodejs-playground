@@ -1,0 +1,25 @@
+{
+  "name": "day3-async-promise",
+  "version": "1.0.0",
+  "main": "dist/index.js",
+  "scripts": {
+    "sync-async": "ts-node src/01-sync-vs-async.ts",
+    "callbacks": "ts-node src/02-callbacks.ts",
+    "event-loop": "ts-node src/03-event-loop.ts",
+    "promise-basics": "ts-node src/04-promise-basics.ts",
+    "promise-chain": "ts-node src/05-promise-chaining.ts",
+    "promise-all": "ts-node src/06-promise-all.ts",
+    "practice": "ts-node src/practice.ts",
+    "build": "tsc",
+    "all": "npm run sync-async && npm run callbacks && npm run event-loop && npm run promise-basics && npm run promise-chain && npm run promise-all && npm run practice"
+  },
+  "keywords": ["typescript", "nodejs", "async", "promise", "callback"],
+  "author": "",
+  "license": "ISC",
+  "description": "Day 3: 非同期処理とPromise",
+  "devDependencies": {
+    "@types/node": "^22.0.0",
+    "ts-node": "^10.9.2",
+    "typescript": "^5.0.0"
+  }
+}

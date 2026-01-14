@@ -1,0 +1,23 @@
+{
+  "name": "day1-typescript-setup",
+  "version": "1.0.0",
+  "main": "dist/index.js",
+  "scripts": {
+    "dev": "ts-node src/index.ts",
+    "build": "tsc",
+    "start": "node dist/index.js",
+    "hello": "ts-node src/hello.ts",
+    "types": "ts-node src/01-basic-types.ts",
+    "interfaces": "ts-node src/02-interfaces.ts",
+    "functions": "ts-node src/03-functions.ts"
+  },
+  "keywords": ["typescript", "nodejs", "learning"],
+  "author": "",
+  "license": "ISC",
+  "description": "Day 1: Node.js + TypeScript環境構築",
+  "devDependencies": {
+    "@types/node": "^25.0.8",
+    "ts-node": "^10.9.2",
+    "typescript": "^5.9.3"
+  }
+}

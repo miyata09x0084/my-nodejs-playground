@@ -1,0 +1,20 @@
+{
+  "name": "day0-js-basics",
+  "version": "1.0.0",
+  "description": "Day 0: JavaScript基本構文おさらい",
+  "type": "module",
+  "scripts": {
+    "01": "node 01-variables.js",
+    "02": "node 02-data-types.js",
+    "03": "node 03-functions.js",
+    "04": "node 04-template-literals.js",
+    "05": "node 05-array-methods.js",
+    "06": "node 06-object-operations.js",
+    "07": "node 07-conditionals.js",
+    "08": "node 08-loops.js",
+    "09": "node 09-classes.js",
+    "10": "node 10-modules/main.js",
+    "practice": "node practice.js",
+    "all": "node 01-variables.js && node 02-data-types.js && node 03-functions.js && node 04-template-literals.js && node 05-array-methods.js && node 06-object-operations.js && node 07-conditionals.js && node 08-loops.js && node 09-classes.js && node 10-modules/main.js && node practice.js"
+  }
+}

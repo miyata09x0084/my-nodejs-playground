@@ -1,0 +1,27 @@
+{
+  "name": "day4-async-await",
+  "version": "1.0.0",
+  "main": "dist/index.js",
+  "scripts": {
+    "async-basics": "ts-node src/01-async-await-basics.ts",
+    "error-handling": "ts-node src/02-error-handling.ts",
+    "custom-errors": "ts-node src/03-custom-errors.ts",
+    "environment": "ts-node src/04-environment.ts",
+    "patterns": "ts-node src/05-practical-patterns.ts",
+    "practice": "ts-node src/practice.ts",
+    "build": "tsc",
+    "all": "npm run async-basics && npm run error-handling && npm run custom-errors && npm run environment && npm run patterns && npm run practice"
+  },
+  "keywords": ["typescript", "nodejs", "async", "await", "error-handling"],
+  "author": "",
+  "license": "ISC",
+  "description": "Day 4: async/awaitとエラーハンドリング",
+  "devDependencies": {
+    "@types/node": "^22.0.0",
+    "ts-node": "^10.9.2",
+    "typescript": "^5.0.0"
+  },
+  "dependencies": {
+    "dotenv": "^16.0.0"
+  }
+}

@@ -1,0 +1,38 @@
+{
+  "compilerOptions": {
+    /* 基本設定 */
+    "target": "ES2022",                          // コンパイル後のJSバージョン
+    "module": "NodeNext",                        // モジュールシステム
+    "moduleResolution": "NodeNext",              // モジュール解決方法
+    "lib": ["ES2022"],                           // 使用するライブラリ
+
+    /* 出力設定 */
+    "outDir": "./dist",                          // コンパイル後の出力先
+    "rootDir": "./src",                          // ソースファイルのルート
+
+    /* 厳格な型チェック */
+    "strict": true,                              // すべての厳格オプションを有効化
+    "noImplicitAny": true,                       // 暗黙のany禁止
+    "strictNullChecks": true,                    // null/undefinedの厳格チェック
+    "strictFunctionTypes": true,                 // 関数の型を厳格にチェック
+
+    /* 追加チェック */
+    "noUnusedLocals": false,                     // 学習用に緩和（本番ではtrueを推奨）
+    "noUnusedParameters": false,                 // 学習用に緩和（本番ではtrueを推奨）
+    "noImplicitReturns": true,                   // 暗黙のreturnを禁止
+    "noFallthroughCasesInSwitch": true,          // switch文のフォールスルーを禁止
+
+    /* モジュール関連 */
+    "esModuleInterop": true,                     // ESモジュールの互換性
+    "allowSyntheticDefaultImports": true,        // デフォルトインポートを許可
+    "resolveJsonModule": true,                   // JSONファイルのインポートを許可
+
+    /* その他 */
+    "skipLibCheck": true,                        // 型定義ファイルのチェックをスキップ
+    "forceConsistentCasingInFileNames": true,    // ファイル名の大文字小文字を一致させる
+    "declaration": true,                          // 型定義ファイルを生成
+    "sourceMap": true                             // ソースマップを生成
+  },
+  "include": ["src/**/*"],
+  "exclude": ["node_modules", "dist"]
+}

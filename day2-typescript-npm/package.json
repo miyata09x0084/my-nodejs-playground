@@ -1,0 +1,22 @@
+{
+  "name": "day2-typescript-npm",
+  "version": "1.0.0",
+  "main": "dist/index.js",
+  "scripts": {
+    "generics": "ts-node src/01-generics-deep.ts",
+    "utility": "ts-node src/02-utility-types.ts",
+    "npm-basics": "ts-node src/03-npm-basics.ts",
+    "practice": "ts-node src/practice.ts",
+    "build": "tsc",
+    "all": "npm run generics && npm run utility && npm run practice"
+  },
+  "keywords": ["typescript", "nodejs", "npm", "generics"],
+  "author": "",
+  "license": "ISC",
+  "description": "Day 2: TypeScript基礎とnpm",
+  "devDependencies": {
+    "@types/node": "^25.0.8",
+    "ts-node": "^10.9.2",
+    "typescript": "^5.9.3"
+  }
+}
